@@ -1,4 +1,3 @@
-# Example Passes
 The following are examples of passes that you could add to your config file for various services:
 
 #### Amazon Instant Video Watchlist
