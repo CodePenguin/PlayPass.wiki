@@ -1,1 +1,3 @@
-Welcome to the PlayPass wiki!
+# PlayPass
+
+[[Example Passes for various services|Example-Passes]]
